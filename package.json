@@ -3,6 +3,15 @@
   "version": "2.0.4",
   "description": "bi'öğrenci öğrenci fırsatları sayfası for NodeBB",
   "main": "library.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sucreistaken/nodebb-plugin-biogrenci.git"
+  },
+  "homepage": "https://github.com/sucreistaken/nodebb-plugin-biogrenci#readme",
+  "bugs": {
+    "url": "https://github.com/sucreistaken/nodebb-plugin-biogrenci/issues"
+  },
+  "author": "sucreistaken",
   "keywords": [
     "nodebb",
     "plugin",

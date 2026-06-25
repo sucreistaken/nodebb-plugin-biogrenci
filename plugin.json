@@ -1,6 +1,6 @@
 {
-  "id": "nodebb-plugin-sso-biogrenci",
-  "url": "",
+  "id": "nodebb-plugin-biogrenci",
+  "url": "https://github.com/sucreistaken/nodebb-plugin-biogrenci",
   "library": "./library.js",
   "staticDirs": {
     "static": "./static"
